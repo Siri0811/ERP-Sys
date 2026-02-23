@@ -1,0 +1,163 @@
+.attendance-page h1 {
+  color: #1f2937;
+  margin-bottom: 30px;
+}
+
+.attendance-summary {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.attendance-summary h2 {
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.overall-percentage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.percentage-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  border: 8px solid;
+  position: relative;
+}
+
+.percentage-circle.excellent {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.1);
+}
+
+.percentage-circle.good {
+  border-color: #3b82f6;
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.percentage-circle.warning {
+  border-color: #f59e0b;
+  background: rgba(245, 158, 11, 0.1);
+}
+
+.percentage-circle.danger {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.percentage-value {
+  font-size: 36px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.attendance-status {
+  font-size: 18px;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.attendance-table {
+  margin-top: 20px;
+}
+
+.subject-name {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.present-count {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.absent-count {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+.percentage-excellent {
+  color: #10b981;
+}
+
+.percentage-good {
+  color: #3b82f6;
+}
+
+.percentage-warning {
+  color: #f59e0b;
+}
+
+.percentage-danger {
+  color: #ef4444;
+}
+
+.badge-excellent {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.badge-good {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.badge-warning {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.attendance-info {
+  background: #f0f9ff;
+  border-left: 4px solid #3b82f6;
+}
+
+.attendance-info h3 {
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+.attendance-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.attendance-info li {
+  padding: 8px 0;
+  color: #6b7280;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.attendance-info li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .percentage-circle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .percentage-value {
+    font-size: 28px;
+  }
+
+  .attendance-table {
+    font-size: 14px;
+  }
+}
